@@ -1,0 +1,4 @@
+disease,prior_probability,sensitivity,specificity
+Heart Disease,0.4587,0.6906,0.6646
+Diabetes,0.3316,0.8077,0.6336
+Breast Cancer,0.6274,0.2521,0.0802
